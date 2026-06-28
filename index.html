@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>JellyStudio Settings</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://telegram.org/js/telegram-web-app.js"></script>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>JellyStudio Assistant</h1>
+            <p class="subtitle">Atur gaya bicara &amp; batasan</p>
+        </div>
+
+        <form id="settings-form">
+            <div class="form-group">
+                <label for="persona_style">Gaya Bicara</label>
+                <select id="persona_style" name="persona_style">
+                    <option value="santai">Santai — seperti ngobrol sama teman</option>
+                    <option value="profesional">Profesional — sopan & hangat</option>
+                    <option value="formal">Formal — bahasa baku & resmi</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="boundaries">Batasan Operasional</label>
+                <textarea id="boundaries" name="boundaries" rows="6"
+                    placeholder="Contoh:&#10;- Jangan menawarkan diskon sendiri tanpa konfirmasi&#10;- Jangan membahas kompetitor&#10;- Semua draft harus direview manual sebelum dikirim ke klien"></textarea>
+                <p class="hint">Tulis aturan yang harus dipatuhi bot. Satu baris per aturan.</p>
+            </div>
+
+            <button type="submit" class="btn-save" id="btn-save">
+                Simpan Pengaturan
+            </button>
+        </form>
+
+        <div id="toast" class="toast hidden"></div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
